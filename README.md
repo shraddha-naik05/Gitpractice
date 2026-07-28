@@ -1,3 +1,4 @@
 #DEMO
 This is regarding the Git Practice !!!!
-Doing RN
+Doing RN 
+I added new line
